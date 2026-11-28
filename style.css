@@ -548,7 +548,4 @@ html { font-size: clamp(14px, 1.4vw + 10px, 18px); }
   transform: scale(2);   /* adjust scale to taste */
   transition: transform 0.3s ease;
 }
-
-
-
-
+.fa-svg{height:1em;width:auto;vertical-align:-.125em;fill:currentColor;overflow:visible}
